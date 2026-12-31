@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Favorite Person</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Quicksand', sans-serif;
+      color: #4a3b3b;
+      background: linear-gradient(135deg, #fdf1f0 0%, #f7e4d4 50%, #f3d5de 100%);
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px 80px;
+    }
+
+    /* Subtle floating particles canvas */
+    #particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 780px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    header {
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Caveat', cursive;
+      font-size: 3.4rem;
+      color: #b55365;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #7d5f5f;
+      letter-spacing: 0.5px;
+    }
+
+    /* Video Card */
+    .card {
+      background: rgba(255, 252, 249, 0.88);
+      border: 1px solid rgba(210, 165, 165, 0.35);
+      border-radius: 18px;
+      padding: 24px;
+      width: 100%;
+      box-shadow: 0 12px 30px rgba(130, 80, 80, 0.08);
+      backdrop-filter: blur(6px);
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #1f1717;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    video {
+      width: 100%;
+      display: block;
+      max-height: 460px;
+      object-fit: cover;
+    }
+
+    .caption {
+      font-family: 'Caveat', cursive;
+      font-size: 1.5rem;
+      color: #8c4d57;
+      text-align: center;
+      margin-top: 14px;
+    }
+
+    /* Note / Letter Card */
+    .letter h2 {
+      font-family: 'Caveat', cursive;
+      font-size: 2.2rem;
+      color: #b55365;
+      margin-bottom: 12px;
+    }
+
+    .letter p {
+      line-height: 1.75;
+      font-size: 1rem;
+      margin-bottom: 12px;
+      color: #544242;
+    }
+
+    .signature {
+      font-family: 'Caveat', cursive;
+      font-size: 1.8rem;
+      color: #b55365;
+      text-align: right;
+      margin-top: 8px;
+    }
+
+    /* Interactive Button */
+    .btn {
+      background: #c96476;
+      color: #fff;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-family: 'Quicksand', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(181, 83, 101, 0.28);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #b55365;
+      transform: translateY(-2px);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(50, 30, 30, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #fffcf9;
+      padding: 30px;
+      border-radius: 18px;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    }
+
+    .modal h3 {
+      font-family: 'Caveat', cursive;
+      font-size: 2.2rem;
+      color: #b55365;
+      margin-bottom: 10px;
+    }
+
+    .modal p {
+      font-size: 0.98rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="particles"></canvas>
+
+  <div class="container">
+    <header>
+      <h1>For my dhrey</h1>
+      <p>A little corner of the internet just for us hihi</p>
+    </header>
+
+    <!-- Video Section -->
+<section class="card">
+  <div class="video-wrapper">
+    <iframe
+      src="https://www.youtube.com/embed/coHnnH3FZeQ?si=G9UMLMLo5jji_Fb6"
+      title="Our Video"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+      style="width: 100%; aspect-ratio: 16 / 9; border: 0; display: block;"
+    ></iframe>
+  </div>
+  <div class="caption">Every moment with you is my favorite memory.</div>
+</section>
+
+    <!-- Love Letter Section -->
+    <section class="card letter">
+      <h2>Dear babii,</h2>
+      <p>
+        I made this little page so you always have a place to come back to whenever you miss me or just need a reminder of how much you mean to me. Even when we're busy or apart, you're the best part of every single day.
+      </p>
+      <p>
+        Thank you for being yourself and being honest, for the laughs, the late-night talks, and all the little moments in between. I can't wait to make even more memories with you. idk what to say napo basta mahal na mahal po kita
+      </p>
+      <div class="signature">— Yours, hot papi</div>
+    </section>
+
+    <button class="btn" id="openNote">Click for a Reminder</button>
+  </div>
+
+  <!-- Surprise Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <h3>Just a reminder...</h3>
+      <p>I'm so proud of you babii, I appreciate everything you do, and I love you more than words can say mwa.</p>
+      <button class="btn" id="closeNote">Close</button>
+    </div>
+  </div>
+
+  <script>
+    // Modal toggle
+    const openBtn = document.getElementById('openNote');
+    const closeBtn = document.getElementById('closeNote');
+    const backdrop = document.getElementById('modalBackdrop');
+
+    openBtn.addEventListener('click', () => backdrop.classList.add('open'));
+    closeBtn.addEventListener('click', () => backdrop.classList.remove('open'));
+    backdrop.addEventListener('click', (e) => {
+      if (e.target === backdrop) backdrop.classList.remove('open');
+    });
+
+    // Floating soft bokeh particles
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let width, height;
+    const particles = [];
+
+    function resize() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    }
+
+    window.addEventListener('resize', resize);
+    resize();
+
+    for (let i = 0; i < 32; i++) {
+      particles.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: Math.random() * 4 + 2,
+        vy: Math.random() * 0.4 + 0.15,
+        vx: (Math.random() - 0.5) * 0.25,
+        alpha: Math.random() * 0.45 + 0.15
+      });
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, width, height);
+      for (const p of particles) {
+        p.y -= p.vy;
+        p.x += p.vx;
+        if (p.y < -10) {
+          p.y = height + 10;
+          p.x = Math.random() * width;
+        }
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(210, 120, 138, ${p.alpha})`;
+        ctx.fill();
+      }
+      requestAnimationFrame(animate);
+    }
+
+    animate();
+  </script>
+</body>
+</html>
